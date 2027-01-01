@@ -1,167 +1,167 @@
 {
-    "last_updated": "2026-12-31 11:58",
-    "total_jobs_analyzed": 488,
+    "last_updated": "2027-01-01 12:17",
+    "total_jobs_analyzed": 481,
     "categories": {
         "Programming Languages": [
             {
                 "skill": "Python",
-                "count": 167,
-                "percentage": 34.2,
-                "trend": 6.1
+                "count": 146,
+                "percentage": 30.4,
+                "trend": -3.8
             },
             {
                 "skill": "SQL",
-                "count": 126,
-                "percentage": 25.8,
-                "trend": 2.9
-            },
-            {
-                "skill": "C++",
-                "count": 24,
-                "percentage": 4.9,
-                "trend": 0.1
+                "count": 116,
+                "percentage": 24.1,
+                "trend": -1.7
             },
             {
                 "skill": "Java",
-                "count": 20,
-                "percentage": 4.1,
-                "trend": 0.0
+                "count": 29,
+                "percentage": 6.0,
+                "trend": 1.9
+            },
+            {
+                "skill": "C++",
+                "count": 27,
+                "percentage": 5.6,
+                "trend": 0.7
             },
             {
                 "skill": "R",
-                "count": 8,
-                "percentage": 1.6,
-                "trend": -0.7
+                "count": 6,
+                "percentage": 1.2,
+                "trend": -0.4
             }
         ],
         "AI & Machine Learning": [
             {
                 "skill": "RAG",
-                "count": 264,
-                "percentage": 54.1,
-                "trend": 2.7
+                "count": 270,
+                "percentage": 56.1,
+                "trend": 2.0
             },
             {
                 "skill": "LLM",
-                "count": 77,
-                "percentage": 15.8,
-                "trend": 0.9
+                "count": 71,
+                "percentage": 14.8,
+                "trend": -1.0
             },
             {
                 "skill": "PyTorch",
-                "count": 23,
-                "percentage": 4.7,
-                "trend": 0.4
+                "count": 18,
+                "percentage": 3.7,
+                "trend": -1.0
             },
             {
                 "skill": "OpenAI API",
-                "count": 20,
-                "percentage": 4.1,
-                "trend": 2.2
-            },
-            {
-                "skill": "Hugging Face",
-                "count": 12,
-                "percentage": 2.5,
-                "trend": 0.2
-            },
-            {
-                "skill": "Pandas",
-                "count": 9,
-                "percentage": 1.8,
-                "trend": 1.2
-            },
-            {
-                "skill": "TensorFlow",
-                "count": 7,
-                "percentage": 1.4,
-                "trend": -0.9
-            },
-            {
-                "skill": "Scikit-Learn",
-                "count": 6,
-                "percentage": 1.2,
-                "trend": 0.4
-            },
-            {
-                "skill": "NumPy",
-                "count": 6,
-                "percentage": 1.2,
-                "trend": 0.8
+                "count": 15,
+                "percentage": 3.1,
+                "trend": -1.0
             },
             {
                 "skill": "LangChain",
+                "count": 10,
+                "percentage": 2.1,
+                "trend": 1.1
+            },
+            {
+                "skill": "Hugging Face",
+                "count": 9,
+                "percentage": 1.9,
+                "trend": -0.6
+            },
+            {
+                "skill": "Pandas",
                 "count": 5,
                 "percentage": 1.0,
+                "trend": -0.8
+            },
+            {
+                "skill": "TensorFlow",
+                "count": 4,
+                "percentage": 0.8,
+                "trend": -0.6
+            },
+            {
+                "skill": "NumPy",
+                "count": 4,
+                "percentage": 0.8,
                 "trend": -0.4
+            },
+            {
+                "skill": "Scikit-Learn",
+                "count": 3,
+                "percentage": 0.6,
+                "trend": -0.6
             }
         ],
         "Cloud & MLOps": [
             {
                 "skill": "Git",
-                "count": 186,
-                "percentage": 38.1,
-                "trend": 4.0
+                "count": 157,
+                "percentage": 32.6,
+                "trend": -5.5
             },
             {
                 "skill": "AWS",
-                "count": 140,
-                "percentage": 28.7,
-                "trend": 6.4
-            },
-            {
-                "skill": "Snowflake",
-                "count": 49,
-                "percentage": 10.0,
-                "trend": 3.4
+                "count": 100,
+                "percentage": 20.8,
+                "trend": -7.9
             },
             {
                 "skill": "Kubernetes",
-                "count": 46,
-                "percentage": 9.4,
-                "trend": -0.3
+                "count": 48,
+                "percentage": 10.0,
+                "trend": 0.6
             },
             {
                 "skill": "Azure",
-                "count": 32,
-                "percentage": 6.6,
-                "trend": -0.8
-            },
-            {
-                "skill": "Spark",
-                "count": 31,
-                "percentage": 6.4,
-                "trend": 0.2
+                "count": 39,
+                "percentage": 8.1,
+                "trend": 1.5
             },
             {
                 "skill": "Docker",
-                "count": 29,
-                "percentage": 5.9,
-                "trend": -0.9
+                "count": 35,
+                "percentage": 7.3,
+                "trend": 1.4
+            },
+            {
+                "skill": "Snowflake",
+                "count": 31,
+                "percentage": 6.4,
+                "trend": -3.6
+            },
+            {
+                "skill": "Spark",
+                "count": 24,
+                "percentage": 5.0,
+                "trend": -1.4
             },
             {
                 "skill": "GCP",
-                "count": 27,
-                "percentage": 5.5,
-                "trend": -0.9
+                "count": 23,
+                "percentage": 4.8,
+                "trend": -0.7
             },
             {
                 "skill": "Airflow",
-                "count": 24,
-                "percentage": 4.9,
-                "trend": 1.0
+                "count": 22,
+                "percentage": 4.6,
+                "trend": -0.3
             },
             {
                 "skill": "Tableau",
-                "count": 18,
-                "percentage": 3.7,
-                "trend": 0.4
+                "count": 15,
+                "percentage": 3.1,
+                "trend": -0.6
             },
             {
                 "skill": "Power BI",
                 "count": 12,
                 "percentage": 2.5,
-                "trend": 0.2
+                "trend": 0.0
             }
         ]
     },
@@ -232,38 +232,35 @@
             "_score": 120
         },
         {
-            "title": "Staff Data Engineer",
-            "company": "BetterHelp",
-            "url": "https://jobicy.com/jobs/171465-staff-data-engineer-7",
-            "salary": "$180,000",
+            "title": "Staff Agent Engineer - US Remote",
+            "company": "TRM Labs",
+            "url": "https://jobicy.com/jobs/174073-staff-agent-engineer-us-remote-2",
+            "salary": "$200,000",
             "skills": [
                 "Python",
-                "SQL",
+                "LLM",
                 "RAG",
+                "LangChain",
+                "OpenAI API",
                 "AWS",
-                "Docker",
-                "Kubernetes",
-                "Airflow",
-                "Git",
-                "Snowflake",
-                "Tableau"
+                "Git"
             ],
             "is_unicorn": false,
             "_score": 120
         },
         {
-            "title": "Senior Health Informatics Data Analyst",
-            "company": "Wellth",
-            "url": "https://jobicy.com/jobs/171312-senior-health-informatics-data-analyst",
-            "salary": "$150K",
+            "title": "Agent Engineer - US Remote",
+            "company": "TRM Labs",
+            "url": "https://jobicy.com/jobs/174072-agent-engineer-us-remote",
+            "salary": "$200,000",
             "skills": [
                 "Python",
-                "SQL",
+                "LLM",
                 "RAG",
-                "Git",
-                "Snowflake",
-                "Tableau",
-                "Power BI"
+                "LangChain",
+                "OpenAI API",
+                "AWS",
+                "Git"
             ],
             "is_unicorn": false,
             "_score": 120
@@ -297,6 +294,22 @@
                 "RAG",
                 "OpenAI API",
                 "Spark"
+            ],
+            "is_unicorn": false,
+            "_score": 110
+        },
+        {
+            "title": "Backend Software Engineer — Secure Mission Systems",
+            "company": "Rackner",
+            "url": "https://jobicy.com/jobs/174098-backend-software-engineer-secure-mission-systems-2",
+            "salary": "$30",
+            "skills": [
+                "Python",
+                "SQL",
+                "LLM",
+                "RAG",
+                "Kubernetes",
+                "Git"
             ],
             "is_unicorn": false,
             "_score": 110
@@ -344,139 +357,6 @@
                 "LLM",
                 "Hugging Face",
                 "AWS",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 110
-        },
-        {
-            "title": "LLM Engineer — Post-Training (Remote - Poland)",
-            "company": "EverAI",
-            "url": "https://jobicy.com/jobs/173318-llm-engineer-post-training-remote-poland-2",
-            "salary": "$20",
-            "skills": [
-                "Python",
-                "PyTorch",
-                "LLM",
-                "Hugging Face",
-                "AWS",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 110
-        },
-        {
-            "title": "LLM Engineer — Post-Training (Remote - Germany)",
-            "company": "EverAI",
-            "url": "https://jobicy.com/jobs/173317-llm-engineer-post-training-remote-germany-2",
-            "salary": "$20",
-            "skills": [
-                "Python",
-                "PyTorch",
-                "LLM",
-                "Hugging Face",
-                "AWS",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 110
-        },
-        {
-            "title": "LLM Engineer — Post-Training (Remote - France)",
-            "company": "EverAI",
-            "url": "https://jobicy.com/jobs/173316-llm-engineer-post-training-remote-france-2",
-            "salary": "$20",
-            "skills": [
-                "Python",
-                "PyTorch",
-                "LLM",
-                "Hugging Face",
-                "AWS",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 110
-        },
-        {
-            "title": "LLM Engineer — Post-Training (Remote - Italy)",
-            "company": "EverAI",
-            "url": "https://jobicy.com/jobs/173315-llm-engineer-post-training-remote-italy-2",
-            "salary": "$20",
-            "skills": [
-                "Python",
-                "PyTorch",
-                "LLM",
-                "Hugging Face",
-                "AWS",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 110
-        },
-        {
-            "title": "LLM Engineer — Post-Training (Remote - Portugal)",
-            "company": "EverAI",
-            "url": "https://jobicy.com/jobs/173314-llm-engineer-post-training-remote-portugal-2",
-            "salary": "$20",
-            "skills": [
-                "Python",
-                "PyTorch",
-                "LLM",
-                "Hugging Face",
-                "AWS",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 110
-        },
-        {
-            "title": "LLM Engineer — Post-Training (Remote - Spain)",
-            "company": "EverAI",
-            "url": "https://jobicy.com/jobs/173311-llm-engineer-post-training-remote-spain-2",
-            "salary": "$20",
-            "skills": [
-                "Python",
-                "PyTorch",
-                "LLM",
-                "Hugging Face",
-                "AWS",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 110
-        },
-        {
-            "title": "Software Engineer, Modeling and Simulation",
-            "company": "Kairos Power",
-            "url": "https://jobicy.com/jobs/173306-software-engineer-modeling-and-simulation",
-            "salary": "$106,322",
-            "skills": [
-                "Python",
-                "C++",
-                "AWS",
-                "Docker",
-                "GCP",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 110
-        },
-        {
-            "title": "Cloud AI & Data Engineer – Databricks m/w/d - remote - deutschlandweit",
-            "company": "Jobgether",
-            "url": "https://www.arbeitnow.com/jobs/companies/jobgether/cloud-ai-data-engineer-databricks-remote-deutschlandweit-germany-487833",
-            "salary": null,
-            "skills": [
-                "Python",
-                "SQL",
-                "LLM",
-                "RAG",
-                "OpenAI API",
-                "AWS",
-                "GCP",
-                "Azure",
-                "Airflow",
-                "Spark",
                 "Git"
             ],
             "is_unicorn": false,
@@ -602,19 +482,114 @@
             "_score": 100
         },
         {
-            "title": "Sr. Product Engineer, Internal Tools - LATAM",
-            "company": "Luxury Presence",
-            "url": "https://jobicy.com/jobs/173265-sr-product-engineer-internal-tools-latam",
-            "salary": "$100",
+            "title": "Senior Agents Platform Engineer (x/f/m)",
+            "company": "Doctolib",
+            "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-agents-platform-engineer-levallois-perret-295335",
+            "salary": null,
             "skills": [
-                "SQL",
+                "Python",
+                "Java",
+                "LLM",
                 "RAG",
+                "OpenAI API",
+                "AWS",
                 "Docker",
                 "Kubernetes",
+                "GCP",
+                "Azure"
+            ],
+            "is_unicorn": false,
+            "_score": 100
+        },
+        {
+            "title": "Senior IA Inference Engineer (x/f/m)",
+            "company": "Doctolib",
+            "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-ia-inference-engineer-levallois-perret-384250",
+            "salary": null,
+            "skills": [
+                "Python",
+                "Java",
+                "C++",
+                "LLM",
+                "RAG",
+                "AWS",
+                "Docker",
+                "Kubernetes",
+                "GCP",
+                "Azure"
+            ],
+            "is_unicorn": false,
+            "_score": 100
+        },
+        {
+            "title": "Senior Forward-Deployed Engineer - EMEA (France)",
+            "company": "Clickhouse",
+            "url": "https://www.arbeitnow.fr/jobs/companies/clickhouse/senior-forward-deployed-engineer-emea-france-paris-65203",
+            "salary": "$500",
+            "skills": [
+                "Python",
+                "SQL",
+                "AWS",
+                "Kubernetes",
+                "GCP",
+                "Azure",
+                "Spark",
                 "Snowflake"
             ],
             "is_unicorn": false,
             "_score": 100
+        },
+        {
+            "title": "AI Strategy & Engineering Expert-Pool",
+            "company": "QuBit Consulting & Solutions AG",
+            "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/ai-strategy-engineering-expert-pool-zug-zurich-luzern-bern-187215",
+            "salary": null,
+            "skills": [
+                "PyTorch",
+                "LLM",
+                "RAG",
+                "LangChain",
+                "Hugging Face",
+                "AWS",
+                "Docker",
+                "Kubernetes",
+                "GCP",
+                "Azure"
+            ],
+            "is_unicorn": false,
+            "_score": 100
+        },
+        {
+            "title": "(MSc/PhD) AI Research Intern, LLMs, Causal Inference & Decision Making",
+            "company": "Prosus",
+            "url": "https://www.arbeitnow.nl/jobs/companies/prosus/msc-phd-ai-research-intern-llms-causal-inference-decision-making-amsterdam-235908",
+            "salary": "$100",
+            "skills": [
+                "Python",
+                "PyTorch",
+                "LLM",
+                "OpenAI API",
+                "Hugging Face"
+            ],
+            "is_unicorn": false,
+            "_score": 100
+        },
+        {
+            "title": "Senior Data Scientist, Full Stack",
+            "company": "TRM Labs",
+            "url": "https://jobicy.com/jobs/174068-senior-data-scientist-full-stack-2",
+            "salary": "$180,000",
+            "skills": [
+                "Python",
+                "SQL",
+                "RAG",
+                "AWS",
+                "Airflow",
+                "Spark",
+                "Git"
+            ],
+            "is_unicorn": false,
+            "_score": 90
         },
         {
             "title": "Lead Data Scientist",
@@ -636,39 +611,32 @@
             "_score": 90
         },
         {
-            "title": "Senior Data Engineer",
-            "company": "Nearform",
-            "url": "https://jobicy.com/jobs/171414-senior-data-engineer-17",
-            "salary": null,
+            "title": "Senior Software Engineer, Full Stack | Product Engineering",
+            "company": "TRM Labs",
+            "url": "https://jobicy.com/jobs/174074-senior-software-engineer-full-stack-product-engineering",
+            "salary": "$180,000",
             "skills": [
                 "Python",
-                "SQL",
+                "Java",
                 "RAG",
                 "AWS",
                 "Kubernetes",
                 "GCP",
-                "Azure",
-                "Spark",
                 "Git"
             ],
             "is_unicorn": false,
             "_score": 90
         },
         {
-            "title": "Senior Data Analyst",
-            "company": "ShopFully",
-            "url": "https://jobicy.com/jobs/171170-senior-data-analyst-8",
-            "salary": null,
+            "title": "Software Engineer I",
+            "company": "Wurl",
+            "url": "https://jobicy.com/jobs/174012-software-engineer-i",
+            "salary": "$122,000",
             "skills": [
                 "Python",
-                "SQL",
-                "R",
-                "LLM",
                 "RAG",
-                "Spark",
-                "Snowflake",
-                "Tableau",
-                "Power BI"
+                "AWS",
+                "Git"
             ],
             "is_unicorn": false,
             "_score": 90
@@ -731,108 +699,6 @@
                 "LLM",
                 "RAG",
                 "AWS"
-            ],
-            "is_unicorn": false,
-            "_score": 90
-        },
-        {
-            "title": "Fullstack Python Developer - freelance",
-            "company": "Lingaro",
-            "url": "https://jobicy.com/jobs/173201-fullstack-python-developer-freelance",
-            "salary": null,
-            "skills": [
-                "Python",
-                "SQL",
-                "LLM",
-                "RAG",
-                "Docker",
-                "Kubernetes",
-                "GCP",
-                "Azure",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 90
-        },
-        {
-            "title": "Staff Software Engineer",
-            "company": "AudioEye",
-            "url": "https://jobicy.com/jobs/173181-staff-software-engineer",
-            "salary": "$300",
-            "skills": [
-                "SQL",
-                "RAG",
-                "AWS",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 90
-        },
-        {
-            "title": "Senior/Staff Software Engineer, Data Pipeline",
-            "company": "Bloomreach",
-            "url": "https://jobicy.com/jobs/173109-senior-staff-software-engineer-data-pipeline-2",
-            "salary": "$1,500",
-            "skills": [
-                "Python",
-                "SQL",
-                "RAG",
-                "Kubernetes",
-                "GCP",
-                "Spark",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 90
-        },
-        {
-            "title": "Senior Customer Success Operations Manager",
-            "company": "Pigment",
-            "url": "https://www.arbeitnow.fr/jobs/companies/pigment/senior-customer-success-operations-manager-paris-184488",
-            "salary": "$100",
-            "skills": [
-                "SQL",
-                "RAG",
-                "AWS",
-                "Snowflake"
-            ],
-            "is_unicorn": false,
-            "_score": 90
-        },
-        {
-            "title": "Data Platform Engineer (CDI)",
-            "company": "mirakllabs",
-            "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/data-platform-engineer-cdi-bordeaux-452686",
-            "salary": null,
-            "skills": [
-                "Python",
-                "SQL",
-                "LLM",
-                "RAG",
-                "AWS",
-                "Docker",
-                "Kubernetes",
-                "GCP",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 90
-        },
-        {
-            "title": "Data Platform Engineer",
-            "company": "mirakllabs",
-            "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/data-platform-engineer-paris-289436",
-            "salary": null,
-            "skills": [
-                "Python",
-                "SQL",
-                "LLM",
-                "RAG",
-                "AWS",
-                "Docker",
-                "Kubernetes",
-                "GCP",
-                "Git"
             ],
             "is_unicorn": false,
             "_score": 90
@@ -918,19 +784,32 @@
             "_score": 80
         },
         {
-            "title": "Senior Data Engineer",
-            "company": "Socure",
-            "url": "https://jobicy.com/jobs/171353-senior-data-engineer-16",
+            "title": "Forward Deployed Engineer, APJ",
+            "company": "Arize AI",
+            "url": "https://jobicy.com/jobs/174081-forward-deployed-engineer-apj-2",
             "salary": null,
             "skills": [
                 "Python",
-                "SQL",
-                "LLM",
+                "Java",
                 "RAG",
                 "AWS",
-                "Airflow",
-                "Spark",
-                "Git"
+                "Docker",
+                "Kubernetes",
+                "GCP",
+                "Azure"
+            ],
+            "is_unicorn": false,
+            "_score": 80
+        },
+        {
+            "title": "Solutions Architect, AdTech",
+            "company": "Wurl",
+            "url": "https://jobicy.com/jobs/174017-solutions-architect-adtech",
+            "salary": "$125,000",
+            "skills": [
+                "Python",
+                "SQL",
+                "RAG"
             ],
             "is_unicorn": false,
             "_score": 80
@@ -1012,208 +891,32 @@
             "_score": 80
         },
         {
-            "title": "Staff Developer, Authentication Enablement",
-            "company": "1Password",
-            "url": "https://jobicy.com/jobs/173308-staff-developer-authentication-enablement",
-            "salary": "$500",
-            "skills": [
-                "Python",
-                "SQL",
-                "Java",
-                "C++",
-                "RAG",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 80
-        },
-        {
-            "title": "Frontend Engineer, Ads",
-            "company": "Reddit",
-            "url": "https://jobicy.com/jobs/173277-frontend-engineer-ads-2",
-            "salary": "$164,200",
-            "skills": [
-                "RAG",
-                "Docker",
-                "Kubernetes"
-            ],
-            "is_unicorn": false,
-            "_score": 80
-        },
-        {
-            "title": "Full Stack Software Engineer",
-            "company": "BetterHelp",
-            "url": "https://jobicy.com/jobs/173216-full-stack-software-engineer",
-            "salary": "$110,000",
-            "skills": [
-                "SQL",
-                "RAG",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 80
-        },
-        {
-            "title": "Full Stack Engineer",
-            "company": "Oddball",
-            "url": "https://jobicy.com/jobs/172961-full-stack-engineer-3",
-            "salary": "$100,000",
-            "skills": [
-                "SQL",
-                "Docker",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 80
-        },
-        {
-            "title": "Senior Engineering Manager",
-            "company": "Vestiairecollective",
-            "url": "https://www.arbeitnow.com/jobs/companies/vestiairecollective/senior-engineering-manager-berlin-473777",
+            "title": "Staff Analytics - Data Analytics Solutions",
+            "company": "Decathlontechnology",
+            "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/staff-analytics-data-analytics-solutions-paris-paris-villeneuve-dascq-nord-446255",
             "salary": null,
             "skills": [
                 "Python",
+                "SQL",
                 "RAG",
                 "AWS",
-                "Kubernetes",
+                "GCP",
                 "Airflow",
                 "Git",
-                "Snowflake",
                 "Tableau"
             ],
             "is_unicorn": false,
             "_score": 80
         },
         {
-            "title": "Senior Data Scientist (m/w/d)",
-            "company": "Machine Learning Reply",
-            "url": "https://www.arbeitnow.com/jobs/companies/machine-learning-reply/senior-data-scientist-munich-177671",
-            "salary": null,
-            "skills": [
-                "Python",
-                "SQL",
-                "R",
-                "RAG",
-                "AWS",
-                "GCP",
-                "Azure",
-                "Spark"
-            ],
-            "is_unicorn": false,
-            "_score": 80
-        },
-        {
-            "title": "Software/Data Engineer",
-            "company": "Prima",
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/software-data-engineer-london-161138",
-            "salary": null,
-            "skills": [
-                "Python",
-                "SQL",
-                "Scikit-Learn",
-                "Pandas",
-                "NumPy",
-                "AWS",
-                "Airflow",
-                "Spark"
-            ],
-            "is_unicorn": false,
-            "_score": 80
-        },
-        {
-            "title": "Software / Machine Learning Engineer",
-            "company": "Prima",
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/software-machine-learning-engineer-london-496860",
-            "salary": null,
-            "skills": [
-                "Python",
-                "PyTorch",
-                "TensorFlow",
-                "RAG",
-                "Hugging Face",
-                "Pandas",
-                "NumPy",
-                "AWS"
-            ],
-            "is_unicorn": false,
-            "_score": 80
-        },
-        {
-            "title": "Data Engineer",
-            "company": "Prima",
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/data-engineer-london-419468",
-            "salary": null,
-            "skills": [
-                "Python",
-                "SQL",
-                "Scikit-Learn",
-                "Pandas",
-                "NumPy",
-                "AWS",
-                "Airflow",
-                "Spark"
-            ],
-            "is_unicorn": false,
-            "_score": 80
-        },
-        {
-            "title": "Talent Acquisition Manager GTM",
-            "company": "Pigment",
-            "url": "https://www.arbeitnow.fr/jobs/companies/pigment/talent-acquisition-manager-gtm-france-439556",
+            "title": "Software Engineer, Knowledge Engine  – Data Infrastructure",
+            "company": "Exa",
+            "url": "https://www.arbeitnow.ch/jobs/companies/exa/software-engineer-knowledge-engine-data-infrastructure-zurich-69746",
             "salary": "$100",
             "skills": [
-                "RAG",
-                "AWS",
-                "Snowflake"
-            ],
-            "is_unicorn": false,
-            "_score": 80
-        },
-        {
-            "title": "Customer Success Architect, EPM - Paris",
-            "company": "Pigment",
-            "url": "https://www.arbeitnow.fr/jobs/companies/pigment/customer-success-architect-epm-paris-371734",
-            "salary": "$100",
-            "skills": [
-                "SQL",
-                "AWS",
-                "Snowflake"
-            ],
-            "is_unicorn": false,
-            "_score": 80
-        },
-        {
-            "title": "Senior Data Platform Engineer (CDI)",
-            "company": "mirakllabs",
-            "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-data-platform-engineer-cdi-bordeaux-87498",
-            "salary": null,
-            "skills": [
                 "Python",
-                "SQL",
                 "RAG",
-                "AWS",
-                "Docker",
-                "Kubernetes",
-                "GCP",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 80
-        },
-        {
-            "title": "Senior Data Platform Engineer (CDI)",
-            "company": "mirakllabs",
-            "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-data-platform-engineer-cdi-paris-403105",
-            "salary": null,
-            "skills": [
-                "Python",
-                "SQL",
-                "RAG",
-                "AWS",
-                "Docker",
-                "Kubernetes",
-                "GCP",
-                "Git"
+                "Spark"
             ],
             "is_unicorn": false,
             "_score": 80
@@ -1472,33 +1175,45 @@
             "_score": 70
         },
         {
-            "title": "Senior Solutions Analyst - Performance",
-            "company": "StackAdapt",
-            "url": "https://jobicy.com/jobs/171323-senior-solutions-analyst-performance",
-            "salary": null,
+            "title": "Senior Mission Systems Engineer",
+            "company": "Scout Space",
+            "url": "https://jobicy.com/jobs/173966-senior-mission-systems-engineer",
+            "salary": "$120,000",
             "skills": [
                 "Python",
-                "SQL",
-                "RAG",
-                "Scikit-Learn",
-                "Pandas",
-                "NumPy",
-                "Snowflake"
+                "Git"
             ],
             "is_unicorn": false,
             "_score": 70
         },
         {
-            "title": "Applied Scientist Intern",
-            "company": "Upstart",
-            "url": "https://jobicy.com/jobs/171284-applied-scientist-intern-3",
-            "salary": "$800",
+            "title": "Senior Integration Specialist",
+            "company": "CareDx, Inc.",
+            "url": "https://jobicy.com/jobs/173833-senior-integration-specialist",
+            "salary": "$95,000",
             "skills": [
                 "Python",
                 "SQL",
-                "RAG",
-                "Spark",
+                "AWS",
+                "Azure",
                 "Git"
+            ],
+            "is_unicorn": false,
+            "_score": 70
+        },
+        {
+            "title": "Staff Software Engineer, AI – Post-Training, Inference & Full-Stack (Model Efficiency, XTM One)",
+            "company": "Filigran",
+            "url": "https://jobicy.com/jobs/173807-staff-software-engineer-ai-post-training-inference-full-stack-model-efficiency-xtm-one",
+            "salary": null,
+            "skills": [
+                "Python",
+                "PyTorch",
+                "LLM",
+                "RAG",
+                "Hugging Face",
+                "Docker",
+                "Kubernetes"
             ],
             "is_unicorn": false,
             "_score": 70
@@ -1576,62 +1291,32 @@
             "_score": 70
         },
         {
-            "title": "Senior Full Stack Product Engineer (TypeScript)",
-            "company": "Maze",
-            "url": "https://jobicy.com/jobs/173309-senior-full-stack-product-engineer-typescript-2",
-            "salary": "$500",
-            "skills": [
-                "SQL",
-                "LLM",
-                "RAG",
-                "AWS",
-                "Kubernetes"
-            ],
-            "is_unicorn": false,
-            "_score": 70
-        },
-        {
-            "title": "Staff Software Engineer, AI-Native Systems",
-            "company": "Wheel",
-            "url": "https://jobicy.com/jobs/173274-staff-software-engineer-ai-native-systems",
-            "salary": "$185,725",
-            "skills": [
-                "Python",
-                "SQL",
-                "LLM",
-                "RAG",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 70
-        },
-        {
-            "title": "Full Stack AI Engineer",
-            "company": "3Y Health",
-            "url": "https://jobicy.com/jobs/173178-full-stack-ai-engineer-3",
+            "title": "Data Analytics Engineer (m/w/d)",
+            "company": "virtual7 GmbH",
+            "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
             "salary": null,
             "skills": [
                 "Python",
                 "SQL",
-                "LLM",
-                "OpenAI API",
-                "AWS",
-                "Git",
-                "Snowflake"
+                "RAG",
+                "NumPy",
+                "Kubernetes",
+                "Airflow",
+                "Spark"
             ],
             "is_unicorn": false,
             "_score": 70
         },
         {
-            "title": "AI Champion",
-            "company": "Teramind",
-            "url": "https://jobicy.com/jobs/173172-ai-champion",
+            "title": "Senior DevOps Engineer (m/w/d)",
+            "company": "VanSprint GmbH",
+            "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/devops-engineer-darmstadt-43152",
             "salary": null,
             "skills": [
                 "Python",
-                "LLM",
-                "RAG",
                 "AWS",
+                "Docker",
+                "Kubernetes",
                 "GCP",
                 "Azure",
                 "Git"
@@ -1640,117 +1325,63 @@
             "_score": 70
         },
         {
-            "title": "Staff Platform Engineer, Agentic Engineering",
-            "company": "N8N",
-            "url": "https://www.arbeitnow.com/jobs/companies/n8n/staff-platform-engineer-agentic-engineering-germany-262082",
-            "salary": "$100",
-            "skills": [
-                "RAG",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 70
-        },
-        {
-            "title": "Field Marketing Manager",
-            "company": "Artemis",
-            "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-field-marketing-manager-495319",
-            "salary": "$100",
-            "skills": [
-                "AWS",
-                "Git"
-            ],
-            "is_unicorn": false,
-            "_score": 70
-        },
-        {
-            "title": "Key Account Manager / Post Sales - German Speaking (f/m/d)",
-            "company": "VOIDS Technology GmbH",
-            "url": "https://www.arbeitnow.com/jobs/companies/voids-technology-gmbh/key-account-manager-post-sales-german-speaking-hamburg-104479",
+            "title": "Senior Geospatial Data Engineer - Government Solutions (f/m/x)",
+            "company": "LiveEO GmbH",
+            "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/senior-geospatial-data-engineer-government-solutions-liveeo-gmbh-berlin-office-hybrid-450794",
             "salary": null,
             "skills": [
                 "Python",
                 "SQL",
                 "RAG",
-                "OpenAI API",
+                "Pandas",
+                "NumPy",
                 "AWS",
-                "GCP",
-                "Snowflake"
+                "Docker"
             ],
             "is_unicorn": false,
             "_score": 70
         },
         {
-            "title": "Solution Consultant, Supply Chain - Paris",
-            "company": "Pigment",
-            "url": "https://www.arbeitnow.fr/jobs/companies/pigment/solution-consultant-supply-chain-paris-466152",
-            "salary": "$100",
+            "title": "Staff Software Engineer, AI – Post-Training, Inference & Full-Stack (Model Efficiency, XTM One)",
+            "company": "Filigran",
+            "url": "https://www.arbeitnow.fr/jobs/companies/filigran/staff-software-engineer-ai-post-training-inference-full-stack-model-efficiency-xtm-one-france-233324",
+            "salary": null,
             "skills": [
-                "AWS",
-                "Snowflake"
+                "Python",
+                "PyTorch",
+                "LLM",
+                "RAG",
+                "Hugging Face",
+                "Docker",
+                "Kubernetes"
             ],
             "is_unicorn": false,
             "_score": 70
         },
         {
-            "title": "Solution Consultant, Financial Consolidation - Paris",
-            "company": "Pigment",
-            "url": "https://www.arbeitnow.fr/jobs/companies/pigment/solution-consultant-financial-consolidation-paris-226726",
-            "salary": "$100",
+            "title": "Analytics Manager, Full Stack",
+            "company": "Affirm",
+            "url": "https://jobicy.com/jobs/174123-analytics-manager-full-stack",
+            "salary": "$50",
             "skills": [
-                "AWS",
-                "Snowflake"
+                "Python",
+                "SQL",
+                "LLM",
+                "RAG"
             ],
             "is_unicorn": false,
-            "_score": 70
+            "_score": 60
         },
         {
-            "title": "Solution Consultant - Paris",
-            "company": "Pigment",
-            "url": "https://www.arbeitnow.fr/jobs/companies/pigment/solution-consultant-paris-397174",
-            "salary": "$100",
+            "title": "Applied Scientist, Safety AI",
+            "company": "Samsara",
+            "url": "https://jobicy.com/jobs/173852-applied-scientist-safety-ai",
+            "salary": "$117,300",
             "skills": [
-                "AWS",
-                "Snowflake"
+                "Git"
             ],
             "is_unicorn": false,
-            "_score": 70
-        },
-        {
-            "title": "Engineering Manager - Backend",
-            "company": "Pigment",
-            "url": "https://www.arbeitnow.fr/jobs/companies/pigment/engineering-manager-backend-france-223065",
-            "salary": "$100",
-            "skills": [
-                "AWS",
-                "Snowflake"
-            ],
-            "is_unicorn": false,
-            "_score": 70
-        },
-        {
-            "title": "Customer Success Manager - Enterprise",
-            "company": "Pigment",
-            "url": "https://www.arbeitnow.fr/jobs/companies/pigment/customer-success-manager-enterprise-paris-288519",
-            "salary": "$100",
-            "skills": [
-                "AWS",
-                "Snowflake"
-            ],
-            "is_unicorn": false,
-            "_score": 70
-        },
-        {
-            "title": "Business Development/Sales & Growth Marketing North America (6-month Internship)",
-            "company": "Pigment",
-            "url": "https://www.arbeitnow.fr/jobs/companies/pigment/business-development-sales-growth-marketing-north-america-6-month-internship-paris-453373",
-            "salary": "$100",
-            "skills": [
-                "AWS",
-                "Snowflake"
-            ],
-            "is_unicorn": false,
-            "_score": 70
+            "_score": 60
         },
         {
             "title": "Junior DataOps Engineer",
@@ -1767,6 +1398,351 @@
             ],
             "is_unicorn": false,
             "_score": 60
+        },
+        {
+            "title": "Senior ML Engineer (Agentic Search)",
+            "company": "Nebius",
+            "url": "https://jobicy.com/jobs/173473-senior-ml-engineer-agentic-search",
+            "salary": null,
+            "skills": [
+                "Python",
+                "C++",
+                "LLM",
+                "RAG",
+                "Hugging Face",
+                "Kubernetes"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Senior Machine Learning Engineer, Ads - Quora",
+            "company": "Quora",
+            "url": "https://jobicy.com/jobs/171887-senior-machine-learning-engineer-ads-quora-2",
+            "salary": "$189,507",
+            "skills": [
+                "Python",
+                "PyTorch",
+                "TensorFlow",
+                "RAG"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Senior Data Engineer",
+            "company": "Nebius",
+            "url": "https://jobicy.com/jobs/171818-senior-data-engineer-18",
+            "salary": null,
+            "skills": [
+                "Python",
+                "SQL",
+                "RAG",
+                "Docker",
+                "Kubernetes",
+                "Airflow"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Senior Product Analyst - Tiki Solitaire Tripeaks",
+            "company": "Scopely",
+            "url": "https://jobicy.com/jobs/171809-senior-product-analyst-tiki-solitaire-tripeaks",
+            "salary": "$10",
+            "skills": [
+                "SQL"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Sr Data Platform Engineer",
+            "company": "Dataiku",
+            "url": "https://jobicy.com/jobs/171695-sr-data-platform-engineer-2",
+            "salary": null,
+            "skills": [
+                "Python",
+                "SQL",
+                "AWS",
+                "Azure",
+                "Git",
+                "Snowflake"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Principal Applied AI Engineer / Forward-Deployed Engineer",
+            "company": "Qualified Digital",
+            "url": "https://jobicy.com/jobs/174054-principal-applied-ai-engineer-forward-deployed-engineer-2",
+            "salary": "$175K",
+            "skills": [
+                "Python",
+                "LLM",
+                "RAG",
+                "Git"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Graph Engineer",
+            "company": "MKS2 Technologies",
+            "url": "https://jobicy.com/jobs/173625-graph-engineer",
+            "salary": "$125,000",
+            "skills": [
+                "Python"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Sr. Software Engineer I, Agent Engineering (Remote Eligible)",
+            "company": "Smartsheet",
+            "url": "https://jobicy.com/jobs/173476-sr-software-engineer-i-agent-engineering-remote-eligible",
+            "salary": "$145,000",
+            "skills": [
+                "Python",
+                "LLM",
+                "RAG",
+                "AWS"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Engineering Manager (BR based only)",
+            "company": "Double",
+            "url": "https://jobicy.com/jobs/173372-engineering-manager-br-based-only-2",
+            "salary": "$12",
+            "skills": [
+                "AWS"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Senior Backend Engineer",
+            "company": "Monzo",
+            "url": "https://jobicy.com/jobs/173348-senior-backend-engineer",
+            "salary": null,
+            "skills": [
+                "Java",
+                "RAG",
+                "AWS",
+                "Docker",
+                "Kubernetes",
+                "GCP"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Senior ML Engineer (f/m/x) - Computer Vision and Vision-Language Models for Earth Observation",
+            "company": "LiveEO GmbH",
+            "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/senior-ml-engineer-computer-vision-and-vision-language-models-for-earth-observation-liveeo-gmbh-berlin-office-hybrid-59236",
+            "salary": null,
+            "skills": [
+                "Python",
+                "SQL",
+                "PyTorch",
+                "Pandas",
+                "AWS",
+                "Docker"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Senior Full Stack Engineer with German (f/m/x) - Government Solutions",
+            "company": "LiveEO GmbH",
+            "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/senior-full-stack-engineer-with-german-government-solutions-liveeo-gmbh-berlin-office-hybrid-284821",
+            "salary": null,
+            "skills": [
+                "Python",
+                "SQL",
+                "LLM",
+                "RAG",
+                "AWS",
+                "GCP"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Engineering Manager for Government Solutions (f/m/x)",
+            "company": "LiveEO GmbH",
+            "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/engineering-manager-for-government-solutions-liveeo-gmbh-berlin-office-hybrid-112303",
+            "salary": null,
+            "skills": [
+                "Python",
+                "SQL",
+                "AWS",
+                "Docker",
+                "Kubernetes",
+                "Git"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Talent & People Ops",
+            "company": "Parallel",
+            "url": "https://www.arbeitnow.fr/jobs/companies/parallel/talent-people-ops-paris-298155",
+            "salary": "$20",
+            "skills": [
+                "RAG"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Cloud and Platform Engineer",
+            "company": "SwissPeak Partners GmbH",
+            "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-281629",
+            "salary": null,
+            "skills": [
+                "Python",
+                "RAG",
+                "Docker",
+                "Kubernetes",
+                "Azure",
+                "Git"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Sales Engineering Manager (Northern Europe & DACH)",
+            "company": "LangChain",
+            "url": "https://www.arbeitnow.nl/jobs/companies/langchain/sales-engineering-manager-northern-europe-dach-amsterdam-317918",
+            "salary": "$460",
+            "skills": [
+                "Python",
+                "LLM",
+                "RAG",
+                "LangChain"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Move to New Zealand - Senior Software Engineer",
+            "company": "Propellerhead",
+            "url": "https://www.arbeitnow.nl/jobs/companies/propellerhead/move-to-new-zealand-senior-software-engineer-amsterdam-430820",
+            "salary": null,
+            "skills": [
+                "Java",
+                "C++",
+                "LLM",
+                "AWS",
+                "Azure",
+                "Git"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Team Lead Software Engineering",
+            "company": "Spectral",
+            "url": "https://www.arbeitnow.nl/jobs/companies/spectral/team-lead-software-engineering-amsterdam-178025",
+            "salary": null,
+            "skills": [
+                "Python",
+                "SQL",
+                "Docker",
+                "Kubernetes",
+                "GCP",
+                "Git"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Medior Software Engineer",
+            "company": "Spectral",
+            "url": "https://www.arbeitnow.nl/jobs/companies/spectral/medior-software-engineer-amsterdam-225386",
+            "salary": null,
+            "skills": [
+                "Python",
+                "SQL",
+                "Docker",
+                "Kubernetes",
+                "GCP",
+                "Git"
+            ],
+            "is_unicorn": false,
+            "_score": 60
+        },
+        {
+            "title": "Relentlessly Curious Payments Operations Specialist",
+            "company": "YNAB",
+            "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
+            "salary": "$75,000",
+            "skills": [
+                "SQL",
+                "RAG",
+                "Spark"
+            ],
+            "is_unicorn": false,
+            "_score": 50
+        },
+        {
+            "title": "Head of Analytics Engineering",
+            "company": "ClassDojo",
+            "url": "https://jobicy.com/jobs/174069-head-of-analytics-engineering",
+            "salary": "$285,000",
+            "skills": [
+                "SQL",
+                "Airflow",
+                "Git"
+            ],
+            "is_unicorn": false,
+            "_score": 50
+        },
+        {
+            "title": "Research Staff, LLMs",
+            "company": "Deepgram",
+            "url": "https://jobicy.com/jobs/173465-research-staff-llms-2",
+            "salary": null,
+            "skills": [
+                "Python",
+                "PyTorch",
+                "LLM",
+                "RAG",
+                "Git"
+            ],
+            "is_unicorn": false,
+            "_score": 50
+        },
+        {
+            "title": "Insights Associate - Retail",
+            "company": "YipitData",
+            "url": "https://jobicy.com/jobs/173457-insights-associate-retail-2",
+            "salary": "$475",
+            "skills": [
+                "Python",
+                "SQL",
+                "RAG"
+            ],
+            "is_unicorn": false,
+            "_score": 50
+        },
+        {
+            "title": "Sr. Performance Engineer",
+            "company": "Aypa Power",
+            "url": "https://jobicy.com/jobs/173363-sr-performance-engineer",
+            "salary": null,
+            "skills": [
+                "Python",
+                "SQL",
+                "RAG",
+                "Tableau",
+                "Power BI"
+            ],
+            "is_unicorn": false,
+            "_score": 50
         }
     ]
 }
